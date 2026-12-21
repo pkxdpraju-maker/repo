@@ -1,0 +1,8 @@
+Origin: prxjvxl's Repo
+Label: prxjvxl's Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: iOS 15–18 Rootless Jailbreak Tweak Repository by prxjvxl

@@ -1,0 +1,35 @@
+Package: com.prxjvxl.lgcompanion
+Version: 4.0
+Architecture: iphoneos-arm64
+Maintainer: prxjvxl
+Installed-Size: 2604
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), dylv.liquidass
+Conflicts: com.custom.liquidasscustomviewfix, com.custom.lgcompanion, com.prajval.lgcompanion
+Replaces: com.custom.liquidasscustomviewfix, com.custom.lgcompanion, com.prajval.lgcompanion
+Filename: ./debs/com.prxjvxl.lgcompanion_4.0_iphoneos-arm64.deb
+Size: 1176762
+MD5sum: 9f5996dc75529e5ce7061df42ee51fdc
+SHA1: 9f52921c5c486616e51d3758c15d1fccdca8c84b
+SHA256: ea9412353df71359b37554a1f9a59b7e6c166e1422d8efe87729a40cef210ec2
+Section: Tweaks
+Description: A companion tweak for LiquidAss supporting iOS 15 through iOS 18. Brings iOS 26/27 Liquid Glass styling to Phone (27Dial), Calculator (27Calc), and Camera (27Cam with Siri AI mode and customizable controls), along with grouped Liquid Glass navigation bars, Performance Mode battery savings, and Custom Views fixes.
+Author: prxjvxl
+Name: LGCompanion
+
+Package: com.prxjvxl.p0sterb0ard15
+Version: 1.2-1+debug
+Architecture: iphoneos-arm64
+Maintainer: prxjvxl
+Installed-Size: 11908
+Depends: mobilesubstrate, preferenceloader, com.foxfort.exiwall
+Filename: ./debs/com.prxjvxl.p0sterb0ard15_1.2-1_debug_iphoneos-arm64.deb
+Size: 4426224
+MD5sum: d7e26615fb3fb5206ba643ca757fc0ca
+SHA1: 54fc26beb2477a3921bd88b3580d50f558ad7218
+SHA256: 9c6c13e568747d76bca106dea48b1d040efcc54797004a48c7fb0044df924dbd
+Section: Tweaks
+Description: Authentic iOS 16/26 Lock Screen for iOS 15 with animated Ambient Mode, beat-reactive glow, Liquid Glass (LiquidAss) compatibility, real Settings wallpaper framing & commit, live Exiwall depth toggle, Home Screen-style widget gallery, and smooth lock/unlock PosterBoard handoff.
+Author: prxjvxl
+Icon: file:///var/jb/Library/PreferenceBundles/PosterBoard15Prefs.bundle/PackageIcon.png
+Name: PosterBoard15
+
