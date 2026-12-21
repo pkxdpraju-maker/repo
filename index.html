@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>prxjvxl's Repo</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0c10;
+      --card: rgba(255, 255, 255, 0.06);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f5f7fa;
+      --muted: #9aa4b2;
+      --accent: #0a84ff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #172033 0%, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+    }
+    .container { max-width: 680px; width: 100%; }
+    .header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .header img {
+      width: 84px;
+      height: 84px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+    h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
+    .subtitle { color: var(--muted); margin-top: 8px; font-size: 1rem; }
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+      margin: 28px 0 36px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 18px;
+      border-radius: 14px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.95rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .btn.primary { background: var(--accent); border-color: transparent; }
+    .btn:hover { transform: translateY(-1px); filter: brightness(1.08); }
+    .section-title {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .cards {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      backdrop-filter: blur(16px);
+    }
+    .pkg-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+    .pkg-name { font-size: 1.2rem; font-weight: 700; }
+    .badge {
+      font-size: 0.78rem;
+      color: #8cc8ff;
+      background: rgba(10, 132, 255, 0.16);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .pkg-meta { color: var(--muted); font-size: 0.85rem; margin-bottom: 12px; }
+    .pkg-desc { line-height: 1.55; color: #dbe2ea; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="CydiaIcon.png" alt="Repo Icon" onerror="this.style.display='none'">
+      <h1>prxjvxl's Repo</h1>
+      <p class="subtitle">iOS 15–18 Rootless Jailbreak Tweaks (iphoneos-arm64)</p>
+    </div>
+
+    <div class="buttons">
+      <a id="sileo-btn" class="btn primary" href="#">Add to Sileo</a>
+      <a id="zebra-btn" class="btn" href="#">Add to Zebra</a>
+      <a id="cydia-btn" class="btn" href="#">Add to Cydia</a>
+    </div>
+
+    <div class="section-title">Featured Packages</div>
+    <div class="cards">
+      <div class="card">
+        <div class="pkg-top">
+          <div class="pkg-name">PosterBoard15</div>
+          <span class="badge">v1.2-1+debug · arm64</span>
+        </div>
+        <div class="pkg-meta">com.prxjvxl.p0sterb0ard15 · Tweaks · Depends: mobilesubstrate, preferenceloader, com.foxfort.exiwall</div>
+        <p class="pkg-desc">
+          Authentic iOS 16/26 Lock Screen for iOS 15 with animated Ambient Mode, beat-reactive glow, Liquid Glass (LiquidAss) compatibility, real Settings wallpaper framing &amp; commit, live Exiwall depth toggle, Home Screen-style widget gallery, and smooth lock/unlock PosterBoard handoff.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="pkg-top">
+          <div class="pkg-name">LGCompanion</div>
+          <span class="badge">v4.0 · arm64</span>
+        </div>
+        <div class="pkg-meta">com.prxjvxl.lgcompanion · Tweaks · Depends: mobilesubstrate (&gt;= 0.9.5000), firmware (&gt;= 15.0), dylv.liquidass</div>
+        <p class="pkg-desc">
+          A companion tweak for LiquidAss supporting iOS 15 through iOS 18. Brings iOS 26/27 Liquid Glass styling to Phone (27Dial), Calculator (27Calc), and Camera (27Cam with Siri AI mode and customizable controls), along with grouped Liquid Glass navigation bars, Performance Mode battery savings, and Custom Views fixes.
+        </p>
+      </div>
+    </div>
+  </div>
+  <script>
+    const repoUrl = window.location.href.replace(/index\.html$/, '');
+    document.getElementById('sileo-btn').href = 'sileo://source/' + repoUrl;
+    document.getElementById('zebra-btn').href = 'zbra://sources/add/' + repoUrl;
+    document.getElementById('cydia-btn').href = 'cydia://url/https://cydia.saurik.com/api/share#?source=' + encodeURIComponent(repoUrl);
+  </script>
+</body>
+</html>
