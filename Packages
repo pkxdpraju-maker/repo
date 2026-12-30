@@ -47,3 +47,54 @@ Description: Companion tweak for nya's LiquidGlass (com.nya.liquidglass) on iOS 
 Author: prxjvxl
 Name: LGNCompanion
 
+Package: com.prxjvxl.p0sterb0ard15
+Version: 1.2
+Architecture: iphoneos-arm64e64e
+Maintainer: prxjvxl
+Installed-Size: 12085
+Depends: mobilesubstrate, preferenceloader, com.foxfort.exiwall
+Filename: ./debs/com.prxjvxl.p0sterb0ard15_1.2_fixed_roothide_iphoneos-arm64e.deb
+Size: 4008316
+MD5sum: f81f3f2aefb9ef7428803830d1321f9f
+SHA1: 55a376ff2268591e5dc3d52fb5e7eb734fb287bb
+SHA256: e693881d6e771f225873cbca5b99f4ee302dbc942f635f56f4a255123f79a0ac
+Section: Tweaks
+Description: Authentic iOS 16/26 Lock Screen for iOS 15 with animated Ambient Mode, beat-reactive glow, Liquid Glass (LiquidAss) compatibility, real Settings wallpaper framing & commit, live Exiwall depth toggle, Home Screen-style widget gallery, and smooth lock/unlock PosterBoard handoff.
+Author: prxjvxl
+Icon: file:///Library/PreferenceBundles/PosterBoard15Prefs.bundle/PackageIcon.png
+Name: PosterBoard15
+
+Package: com.prxjvxl.p0sterb0ard15
+Version: 1.2
+Architecture: iphoneos-arm6464
+Maintainer: prxjvxl
+Installed-Size: 12085
+Depends: mobilesubstrate, preferenceloader, com.foxfort.exiwall
+Filename: ./debs/com.prxjvxl.p0sterb0ard15_1.2_fixed_rootless_iphoneos-arm64.deb
+Size: 4008434
+MD5sum: 3f05c50f77d54526934ec8408aad2877
+SHA1: 4173cd4e65f434e2ed27ac790ea229721ccf3b53
+SHA256: e358ba6cc4b57b9deca95b516e60af08263a7c4c9b6deb358946cc3ca94c386a
+Section: Tweaks
+Description: Authentic iOS 16/26 Lock Screen for iOS 15 with animated Ambient Mode, beat-reactive glow, Liquid Glass (LiquidAss) compatibility, real Settings wallpaper framing & commit, live Exiwall depth toggle, Home Screen-style widget gallery, and smooth lock/unlock PosterBoard handoff.
+Author: prxjvxl
+Icon: file:///var/jb/Library/PreferenceBundles/PosterBoard15Prefs.bundle/PackageIcon.png
+Name: PosterBoard15
+
+Package: com.prxjvxl.p0sterb0ard15
+Version: 1.2
+Architecture: iphoneos-arm
+Maintainer: prxjvxl
+Installed-Size: 12085
+Depends: mobilesubstrate, preferenceloader, com.foxfort.exiwall
+Filename: ./debs/com.prxjvxl.p0sterb0ard15_1.2_fixed_rootful_iphoneos-arm.deb
+Size: 4008068
+MD5sum: 0ad9243f80148715542ae34eefb206f6
+SHA1: 8a1214894fcc0afb94e6d943faf2e0006b6ee56f
+SHA256: d5b9c4ac8daa82057f0bc71c58abab0b4720e0d0c5ccc1acc5dc59e62ba136f6
+Section: Tweaks
+Description: Authentic iOS 16/26 Lock Screen for iOS 15 with animated Ambient Mode, beat-reactive glow, Liquid Glass (LiquidAss) compatibility, real Settings wallpaper framing & commit, live Exiwall depth toggle, Home Screen-style widget gallery, and smooth lock/unlock PosterBoard handoff.
+Author: prxjvxl
+Icon: file:///Library/PreferenceBundles/PosterBoard15Prefs.bundle/PackageIcon.png
+Name: PosterBoard15
+
