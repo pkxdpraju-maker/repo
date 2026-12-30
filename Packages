@@ -1,3 +1,54 @@
+Package: com.prxjvxl.lgncompanion
+Version: 3.1
+Architecture: iphoneos-arm64
+Maintainer: prxjvxl
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Conflicts: com.prxjvxl.lgcompanion
+Replaces: com.prxjvxl.lgcompanion
+Filename: ./debs/com.prxjvxl.lgncompanion_3.1_iphoneos-arm64.deb
+Size: 1641714
+MD5sum: cc6a9bbeda4de8dd8967bfadea4a89ae
+SHA1: fa43dae059c21c74475ca350f56ba3654a10e24f
+SHA256: 5245fabe247ddbe3f8bffb5b966d275f436a6406d4f3a64366389479275e7c66
+Section: Tweaks
+Description: Unified adaptive companion tweak for Liquid (Gl)ass (LiquidAss) and Liquid Glass by nya (Rootless). Includes real iOS 26 rounded Status Bar (legacy + modern) & Control Center icons, standalone Settings panel with per-setting (Liquidass | Liquid Glass) segmented controls when both exist, native NLGPage in Liquid Glass, and SYSTEM UI settings in LiquidAss.
+Author: prxjvxl
+Name: LGNCompanion
+
+Package: com.prxjvxl.lgncompanion
+Version: 3.1
+Architecture: iphoneos-arm
+Maintainer: prxjvxl
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Conflicts: com.prxjvxl.lgcompanion
+Replaces: com.prxjvxl.lgcompanion
+Filename: ./debs/com.prxjvxl.lgncompanion_3.1_iphoneos-arm.deb
+Size: 1641632
+MD5sum: 6b9ef1bbd6889b5ad3756812ccc17f63
+SHA1: c3644574047174e66efbb314bd85dad2e5b3247b
+SHA256: bc3febfce677fb27aabcb5ba1f14444425cf9f2435437e8d415cc5a1b7a7211e
+Section: Tweaks
+Description: Unified adaptive companion tweak for Liquid (Gl)ass (LiquidAss) and Liquid Glass by nya (Rootful). Includes real iOS 26 rounded Status Bar (legacy + modern) & Control Center icons, standalone Settings panel with per-setting (Liquidass | Liquid Glass) segmented controls when both exist, native NLGPage in Liquid Glass, and SYSTEM UI settings in LiquidAss.
+Author: prxjvxl
+Name: LGNCompanion
+
+Package: com.prxjvxl.lgncompanion
+Version: 3.1
+Architecture: iphoneos-arm64e
+Maintainer: prxjvxl
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Conflicts: com.prxjvxl.lgcompanion
+Replaces: com.prxjvxl.lgcompanion
+Filename: ./debs/com.prxjvxl.lgncompanion_3.1_iphoneos-arm64e.deb
+Size: 1641634
+MD5sum: a52e125b3e168561a213aecfe1de072a
+SHA1: 2fb4fdfd69e237eebf6c06fb3ddc823ca093f162
+SHA256: 9925d24ed68abec24e95f42e0b301ba3b8aad2cb0d793b548f19ad07cbee9fd3
+Section: Tweaks
+Description: Unified adaptive companion tweak for Liquid (Gl)ass (LiquidAss) and Liquid Glass by nya (RootHide). Includes real iOS 26 rounded Status Bar (legacy + modern) & Control Center icons, standalone Settings panel with per-setting (Liquidass | Liquid Glass) segmented controls when both exist, native NLGPage in Liquid Glass, and SYSTEM UI settings in LiquidAss.
+Author: prxjvxl
+Name: LGNCompanion
+
 Package: com.prxjvxl.p0sterb0ard15
 Version: 1.2
 Architecture: iphoneos-arm64e
