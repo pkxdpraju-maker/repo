@@ -5,4 +5,25 @@ Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: iOS 15–18 Rootless Jailbreak Tweak Repository by prxjvxl
+Description: iOS 15-18 Jailbreak Tweak Repository by prxjvxl
+Date: Wed, 30 Dec 2026 12:44:27 GMT
+MD5Sum:
+ 5ceb2890f78d89b770951fa12bfc7f7a 5308 Packages
+ a9606b8efde605988f78804d43163ae9 1441 Packages.gz
+ a8c510c1e506d320031c1ac0a760495e 1766 Packages.bz2
+ 03c976becd7caa27f04c29206253f720 1476 Packages.xz
+SHA1:
+ 4d95ff32367697b282c3649bb77caa4cf763caf1 5308 Packages
+ ba3a40fa80daac61234c1d0eff05c8670161b68b 1441 Packages.gz
+ ec49633d380d11e4f4eb998539110a0e1a5cbad0 1766 Packages.bz2
+ 8bea49096b0b5bad14a8730d4a396f257765b4be 1476 Packages.xz
+SHA256:
+ 614187a9dadeb407cf2fb14732eb2714506cb7c29bd1510dc9a0167df80bfc20 5308 Packages
+ ebf36d035d4ca10931502f1aaeb62f9582572064c395296dddbe8bc01fe649e8 1441 Packages.gz
+ a89b87ea49c22c5aa006e795b7f6e4ddeae7f83ff845d6cf6171488c6d50511f 1766 Packages.bz2
+ cac47daf8cc7c9cfe3f54c06fa5e0c414a5f98e597c4da021a81bdd98349bb48 1476 Packages.xz
+SHA512:
+ 5a87a8ca1502d0c622ae7b6bf4cabdccc930f2c7db7704c86203f9c2dec9e0b25f5f407bb0dcf9c1510517be7471e52aaa8e09f5fbdcbc69719fee114a87831a 5308 Packages
+ 58323a73b7e30977de61c53148a36c6ec51ddcafc6fa0362823bd9bb172af5168991858175fe379eed5c48d1131247c7c4f048e3d0af2902b89184be86a6c4ea 1441 Packages.gz
+ 4e65fe90c5255193c0a88fc32c580eb9b67f49f0b56ee785e7f536ee002cd209461fad0e6065eb6ebe199f1252d6ca185b766eca26cedb7e20ff5d3286925bf5 1766 Packages.bz2
+ 520e802255111432a804dfb4400c6babe46bae1e947f1bf5676f789c1157a8d1e44ebcba02913bd677a5afcf0807f1d02cb99d72c2d67c68d1b80e7e5742eff4 1476 Packages.xz
