@@ -49,15 +49,15 @@ Name: LGNCompanion
 
 Package: com.prxjvxl.p0sterb0ard15
 Version: 1.2
-Architecture: iphoneos-arm64e64e
+Architecture: iphoneos-arm64e
 Maintainer: prxjvxl
 Installed-Size: 12085
 Depends: mobilesubstrate, preferenceloader, com.foxfort.exiwall
 Filename: ./debs/com.prxjvxl.p0sterb0ard15_1.2_fixed_roothide_iphoneos-arm64e.deb
-Size: 4008316
-MD5sum: f81f3f2aefb9ef7428803830d1321f9f
-SHA1: 55a376ff2268591e5dc3d52fb5e7eb734fb287bb
-SHA256: e693881d6e771f225873cbca5b99f4ee302dbc942f635f56f4a255123f79a0ac
+Size: 4008380
+MD5sum: 3cb94122698ad5aef39405da557ae2dd
+SHA1: 28c62be695a73761e1aeac7adba50588ee77bb9d
+SHA256: 6c399a81fd7f8974605dcda67fe98ff3418cff89abb4bb60f31c52f18f37f57e
 Section: Tweaks
 Description: Authentic iOS 16/26 Lock Screen for iOS 15 with animated Ambient Mode, beat-reactive glow, Liquid Glass (LiquidAss) compatibility, real Settings wallpaper framing & commit, live Exiwall depth toggle, Home Screen-style widget gallery, and smooth lock/unlock PosterBoard handoff.
 Author: prxjvxl
@@ -66,15 +66,15 @@ Name: PosterBoard15
 
 Package: com.prxjvxl.p0sterb0ard15
 Version: 1.2
-Architecture: iphoneos-arm6464
+Architecture: iphoneos-arm64
 Maintainer: prxjvxl
 Installed-Size: 12085
 Depends: mobilesubstrate, preferenceloader, com.foxfort.exiwall
 Filename: ./debs/com.prxjvxl.p0sterb0ard15_1.2_fixed_rootless_iphoneos-arm64.deb
-Size: 4008434
-MD5sum: 3f05c50f77d54526934ec8408aad2877
-SHA1: 4173cd4e65f434e2ed27ac790ea229721ccf3b53
-SHA256: e358ba6cc4b57b9deca95b516e60af08263a7c4c9b6deb358946cc3ca94c386a
+Size: 4008442
+MD5sum: 2fae37c4a134ccabb3d6161b155aef0e
+SHA1: 0830415264572a5c95e8d12b826e66b805e7678f
+SHA256: 109c9f4fbe0b64f0e19bfe86975b975f5cbfaf58dd8ee4d7b89fc222bd822b62
 Section: Tweaks
 Description: Authentic iOS 16/26 Lock Screen for iOS 15 with animated Ambient Mode, beat-reactive glow, Liquid Glass (LiquidAss) compatibility, real Settings wallpaper framing & commit, live Exiwall depth toggle, Home Screen-style widget gallery, and smooth lock/unlock PosterBoard handoff.
 Author: prxjvxl
