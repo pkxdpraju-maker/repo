@@ -1,0 +1,65 @@
+name: Update APT Repo & Deploy Pages
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'debs/**'
+      - 'Release'
+      - 'index.html'
+      - 'CydiaIcon.png'
+      - '.github/workflows/update-repo.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Install dpkg-dev and compressors
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y dpkg-dev bzip2 gzip xz-utils
+
+      - name: Generate Packages indexes
+        run: |
+          dpkg-scanpackages -m ./debs > Packages
+          bzip2 -kfc Packages > Packages.bz2
+          gzip -kfc Packages > Packages.gz
+          xz -kfc Packages > Packages.xz
+
+      - name: Commit and push updated indexes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Packages Packages.bz2 Packages.gz Packages.xz
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto-update APT Packages indexes"
+            git push
+          fi
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
