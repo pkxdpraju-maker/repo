@@ -5,7 +5,6 @@ on:
     branches: [ main ]
     paths:
       - 'debs/**'
-      - 'Release'
       - 'index.html'
       - 'CydiaIcon.png'
       - '.github/workflows/update-repo.yml'
@@ -35,20 +34,50 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y dpkg-dev bzip2 gzip xz-utils
 
-      - name: Generate Packages indexes
+      - name: Generate Packages indexes and Release with checksums
         run: |
+          touch .nojekyll
           dpkg-scanpackages -m ./debs > Packages
           bzip2 -kfc Packages > Packages.bz2
           gzip -kfc Packages > Packages.gz
           xz -kfc Packages > Packages.xz
+          python3 - << 'PYEOF'
+          import hashlib, os
+          from datetime import datetime, timezone
+
+          files = ["Packages", "Packages.gz", "Packages.bz2", "Packages.xz"]
+          now = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S GMT")
+
+          lines = [
+              "Origin: prxjvxl's Repo",
+              "Label: prxjvxl's Repo",
+              "Suite: stable",
+              "Version: 1.0",
+              "Codename: ios",
+              "Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e",
+              "Components: main",
+              "Description: iOS 15-18 Jailbreak Tweak Repository by prxjvxl",
+              f"Date: {now}",
+          ]
+
+          for label, algo in [("MD5Sum", "md5"), ("SHA1", "sha1"), ("SHA256", "sha256"), ("SHA512", "sha512")]:
+              lines.append(f"{label}:")
+              for f in files:
+                  data = open(f, "rb").read()
+                  h = hashlib.new(algo, data).hexdigest()
+                  lines.append(f" {h} {len(data)} {f}")
+
+          with open("Release", "w", newline="\n") as out:
+              out.write("\n".join(lines) + "\n")
+          PYEOF
 
       - name: Commit and push updated indexes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add Packages Packages.bz2 Packages.gz Packages.xz
+          git add .nojekyll Release Packages Packages.bz2 Packages.gz Packages.xz
           if ! git diff --cached --quiet; then
-            git commit -m "Auto-update APT Packages indexes"
+            git commit -m "Auto-update APT Packages indexes and Release checksums"
             git push
           fi
 
